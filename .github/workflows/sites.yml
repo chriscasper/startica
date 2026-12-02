@@ -42,7 +42,7 @@ jobs:
         with:
           # A release event checks out its tag; the sites are deployed from main.
           ref: ${{ github.event_name == 'release' && 'main' || '' }}
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: 24
       - run: corepack enable
@@ -73,7 +73,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event_name == 'release' && 'main' || '' }}
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: 24
       - run: corepack enable

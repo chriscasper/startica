@@ -17,9 +17,9 @@
     "@startica/brand": "workspace:*",
     "@startica/web-theme": "workspace:*",
     "@tailwindcss/vite": "^4.3.5",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "simple-engine": "^2.1.0",
     "tailwindcss": "^4.3.5",
-    "wrangler": "^4.158.0"
+    "wrangler": "^4.169.1"
   }
 }

@@ -18,8 +18,8 @@
     "@types/node": "^24",
     "drizzle-kit": "^0.31.11",
     "typescript": "^6.0.3",
-    "vite": "^8.3.6",
-    "vitest": "^5.1.0"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   },
   "dependencies": {
     "croner": "^11.0.0",
